@@ -7,7 +7,7 @@ import { SuccessStep } from "./components/SuccessStep";
 
 
 export default function Home() {
-  const [step, setStep] = useState(2);
+  const [step, setStep] = useState(0);
   const [form, setForm] = useState({
     firstname: "",
     lastname: "",
